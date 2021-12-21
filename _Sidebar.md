@@ -15,6 +15,10 @@
 
 <ul>
 <li>
-Tutorials
+  Tutorials
+  <ul>
+    <li><a href="https://github.com/sharpc42/AVE/wiki/Basic-Demo">Basic Demo</li>
+    <li><a href="https://github.com/sharpc42/AVE/wiki/Magnetic Fields">Magnetic Fields</li>
+  </ul>
 </li>
 </ul>
