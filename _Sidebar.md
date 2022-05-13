@@ -9,6 +9,7 @@
     <li><a href="https://github.com/sharpc42/AVE/wiki/Getting-Started">Getting Started</li>
     <li><a href="https://github.com/sharpc42/AVE/wiki/Overview">Overview</li>
     <li><a href="https://github.com/sharpc42/AVE/wiki/Troubleshooting">Troubleshooting</li>
+    <li><a href="https://github.com/sharpc42/AVE/wiki/UpdateHistory">Update History</li>
   </ul>
 </li>
 </ul>
