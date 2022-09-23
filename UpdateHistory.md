@@ -12,7 +12,7 @@ June 24, 2022
 - Added hack-y solution for handling density as conservation variable instead of primitive; more robust handling intended for the future
 - Added "--config" flag to force AVE to configure Athena if for example a previous config failed; AVE will see it as not needing a new config the next time and this seemed the simplest solution
 - Made several edits to the "messages" file to clarify program flow as part of UX
-- Some minor refactoring of main.py
+- Some minor refactoring of main.py to streamline event handling
 - Turned overwrite okay prompt into a warning because a "no" response unintentionally ended the program and it's unlikely to be a user concern worth any complexity
 
 September 22, 2022
