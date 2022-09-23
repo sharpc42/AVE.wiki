@@ -1,7 +1,7 @@
 May 11, 2022
 - Works correctly on Windows (if you follow above steps)
-- Fixed error where correct filename format was not correctly identified (main.py)
-- Fixed error where "max quantity" shortcut was only returning max of first time step for all time steps (artist.py)
+- Fixed error where correct filename format was not correctly identified
+- Fixed error where "max quantity" shortcut was only returning max of first time step for all time steps
 
 June 22, 2022
 - Added support for updating dependencies in a conda environment
